@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26",
+  "processNames": [
+    {
+      "name": "mimikatz.exe",
+      "category": "Trích xuất thông tin xác thực",
+      "description": "Công cụ hacktool nổi tiếng dùng để đọc mật khẩu/băm mật khẩu từ bộ nhớ Windows.",
+      "severity": "critical"
+    },
+    {
+      "name": "lazagne.exe",
+      "category": "Trích xuất thông tin xác thực",
+      "description": "Công cụ hacktool thu thập mật khẩu đã lưu từ trình duyệt và hệ thống.",
+      "severity": "critical"
+    },
+    {
+      "name": "rubeus.exe",
+      "category": "Tấn công Kerberos",
+      "description": "Công cụ hacktool dùng để khai thác/tấn công giao thức xác thực Kerberos.",
+      "severity": "critical"
+    },
+    {
+      "name": "sharpdump.exe",
+      "category": "Trích xuất thông tin xác thực",
+      "description": "Công cụ hacktool đọc LSASS để lấy băm mật khẩu.",
+      "severity": "critical"
+    },
+    {
+      "name": "pwdump.exe",
+      "category": "Trích xuất thông tin xác thực",
+      "description": "Công cụ hacktool trích xuất băm mật khẩu của tài khoản Windows.",
+      "severity": "critical"
+    },
+    {
+      "name": "pwdump7.exe",
+      "category": "Trích xuất thông tin xác thực",
+      "description": "Công cụ hacktool trích xuất băm mật khẩu của tài khoản Windows.",
+      "severity": "critical"
+    },
+    {
+      "name": "fgdump.exe",
+      "category": "Trích xuất thông tin xác thực",
+      "description": "Công cụ hacktool trích xuất băm mật khẩu của tài khoản Windows.",
+      "severity": "critical"
+    },
+    {
+      "name": "gsecdump.exe",
+      "category": "Trích xuất thông tin xác thực",
+      "description": "Công cụ hacktool đọc bí mật hệ thống Windows.",
+      "severity": "critical"
+    },
+    {
+      "name": "wce.exe",
+      "category": "Trích xuất thông tin xác thực",
+      "description": "Windows Credential Editor - công cụ hacktool đọc/ghi thông tin xác thực trong bộ nhớ.",
+      "severity": "critical"
+    },
+    {
+      "name": "njrat.exe",
+      "category": "Mã độc điều khiển từ xa",
+      "description": "Tên tiến trình của NJRAT, một họ trojan truy cập từ xa phổ biến.",
+      "severity": "critical"
+    },
+    {
+      "name": "nanocore.exe",
+      "category": "Mã độc điều khiển từ xa",
+      "description": "Tên tiến trình của NanoCore RAT, trojan điều khiển máy từ xa.",
+      "severity": "critical"
+    },
+    {
+      "name": "quasarrat.exe",
+      "category": "Mã độc điều khiển từ xa",
+      "description": "Tên tiến trình của Quasar RAT, trojan điều khiển máy từ xa.",
+      "severity": "critical"
+    },
+    {
+      "name": "asyncrat.exe",
+      "category": "Mã độc điều khiển từ xa",
+      "description": "Tên tiến trình của AsyncRAT, trojan điều khiển máy từ xa.",
+      "severity": "critical"
+    },
+    {
+      "name": "remcos.exe",
+      "category": "Mã độc điều khiển từ xa",
+      "description": "Tên tiến trình của Remcos RAT, thường bị lạm dụng để điều khiển máy từ xa.",
+      "severity": "critical"
+    },
+    {
+      "name": "darkcomet.exe",
+      "category": "Mã độc điều khiển từ xa",
+      "description": "Tên tiến trình của DarkComet RAT, trojan điều khiển máy từ xa.",
+      "severity": "critical"
+    },
+    {
+      "name": "xmrig.exe",
+      "category": "Đào tiền mã hoá",
+      "description": "Trình đào tiền mã hoá thường bị cài lén (dual-use, có thể là phần mềm hợp pháp nếu bạn tự cài).",
+      "severity": "warning"
+    },
+    {
+      "name": "keylogger.exe",
+      "category": "Ghi phím",
+      "description": "Tên tiến trình gợi ý phần mềm ghi lại thao tác bàn phím.",
+      "severity": "warning"
+    }
+  ],
+  "sha256": []
+}

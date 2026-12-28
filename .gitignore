@@ -1,0 +1,40 @@
+# Dependencies & build output (không bao giờ đưa lên GitHub)
+node_modules/
+out/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+*.exe
+*.msi
+*.blockmap
+
+# Dữ liệu kiểm thử cục bộ: log/ảnh chụp có thể chứa đường dẫn máy, tên tiến trình đang dùng
+tests/artifacts/
+tests/fixtures/*.y4m
+*.log
+test-results/
+tests/.tmp/
+*.tmp
+
+# Dữ liệu người dùng / bí mật cục bộ
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+vault/
+lock-state.json
+guardian.log
+update.lock
+activity.json
+settings.json
+
+# Hệ điều hành / trình soạn thảo
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

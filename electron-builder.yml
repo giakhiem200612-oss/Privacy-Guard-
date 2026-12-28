@@ -1,0 +1,44 @@
+appId: com.privacyguard.app
+productName: Privacy Guard
+executableName: Privacy Guard
+copyright: Copyright © 2026 Privacy Guard
+directories:
+  output: dist
+  buildResources: resources
+files:
+  - out/**
+  - package.json
+extraResources:
+  - from: resources
+    to: resources
+    filter:
+      - '**/*'
+asar: true
+compression: normal
+npmRebuild: false
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: resources/icons/icon.ico
+  requestedExecutionLevel: asInvoker
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Privacy Guard
+  uninstallDisplayName: Privacy Guard
+  installerIcon: resources/icons/icon.ico
+  uninstallerIcon: resources/icons/icon.ico
+  installerHeaderIcon: resources/icons/icon.ico
+  deleteAppDataOnUninstall: false
+  runAfterFinish: true
+  # Khi cài bản mới trên bản cũ: electron-builder tự gọi uninstaller bản cũ (/S ... --updated) để gỡ
+  # phiên bản cũ (kể cả khi cài sang thư mục khác), giữ dữ liệu người dùng (--updated).
+  # Script include thêm của dự án: tạo cờ bảo trì update.lock để tiến trình canh gác (guardian) nhường
+  # đường cho trình cài đặt / trình gỡ cài đặt thay vì chống lại việc nâng cấp, gỡ cài đặt.
+  include: build/installer.nsh
+  artifactName: Privacy-Guard-Setup-${version}.${ext}
